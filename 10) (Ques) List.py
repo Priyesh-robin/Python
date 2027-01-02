@@ -119,7 +119,6 @@
 # a.sort()
 # print(a[-2])
 
-
 # # Method 2 -> Without using sort()
 
 # a = [2,96,69,77,145,20]
