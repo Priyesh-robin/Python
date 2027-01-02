@@ -99,3 +99,78 @@ Output: [9, 11, 12, 22, 25, 34, 64]
 #             arr[j] , arr[j+1] = arr[j+1] , arr[j]
 
 # print(arr)
+
+
+"""
+Question: Rotate a List to the Right by K Positions
+
+Write a Python program to rotate a list to the right by K positions
+using a loop.
+
+Example:
+Input:
+arr = [1, 2, 3, 4, 5]
+k = 4
+
+Output:
+[4, 5, 1, 2, 3]
+# """
+
+# arr = [1, 2, 3, 4, 5]
+# k = 2
+
+# for i in range(k):
+#     last= arr.pop()
+#     arr.insert(0,last)
+# print(arr)
+    
+"""
+# Find the Second Greatest Element
+#
+# Find the second-greatest distinct element.
+#
+# Example:
+# Input: [2, 96, 69, 77, 145, 20]
+# Output: Second greatest element = 96
+"""
+
+# numbers = [2, 96, 69, 77, 145, 20]
+# lar = numbers[0]
+
+# for num in numbers:
+#     if num>lar:
+#         lar=num
+# numbers.remove(lar)
+
+# sec = number[0]
+# for num in numbers:
+#     if num>sec:
+#         sec=num
+# print(f"second largest:",{sec})
+
+"""
+Question: Merge Two Sorted Lists Without Using sort()
+
+Write a Python program to merge two sorted lists into a single
+sorted list without using the sort() function or any Sorting Algo.
+
+Example:
+Input:
+arr1 = [1, 4, 7, 10]
+arr2 = [2, 3, 8, 9]
+
+Output:
+[1, 2, 3, 4, 7, 8, 9, 10]
+"""
+
+# arr1 = [1, 4, 7, 10]
+# arr2 = [2, 3, 8, 9]
+
+# result = arr1 + arr2   
+
+# for i in range(len(result)):
+#     for j in range(len(result) - 1):
+#         if result[j] > result[j + 1]:
+#             result[j], result[j + 1] = result[j + 1], result[j] 
+
+# print(result)
